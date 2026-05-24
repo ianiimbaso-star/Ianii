@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farm Fresh Products - Advertise & Sell</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🌾 Farm Fresh Products</h1>
+            <p>Quality produce directly from the farm to your table</p>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <ul>
+                <li><a href="#home" onclick="showSection('home')">Home</a></li>
+                <li><a href="#products" onclick="showSection('products')">Products</a></li>
+                <li><a href="#add-product" onclick="showSection('add-product')">Add Product</a></li>
+                <li><a href="#about" onclick="showSection('about')">About</a></li>
+            </ul>
+        </nav>
+
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <h2>Welcome to Our Farm</h2>
+            <p>We grow the finest quality farm products with care and dedication. Browse our products or add your own!</p>
+            <div class="welcome-grid">
+                <div class="welcome-card">
+                    <h3>🥕 Fresh Vegetables</h3>
+                    <p>Organic, locally grown vegetables</p>
+                </div>
+                <div class="welcome-card">
+                    <h3>🍎 Fresh Fruits</h3>
+                    <p>Seasonal fruits picked fresh</p>
+                </div>
+                <div class="welcome-card">
+                    <h3>🥬 Greens & Herbs</h3>
+                    <p>Leafy greens and aromatic herbs</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="section">
+            <h2>Our Products</h2>
+            <div id="products-list" class="products-grid">
+                <!-- Products will be displayed here -->
+            </div>
+            <p id="no-products" class="no-products">No products added yet. <a href="#" onclick="showSection('add-product')">Add one now!</a></p>
+        </section>
+
+        <!-- Add Product Section -->
+        <section id="add-product" class="section">
+            <h2>Add New Product</h2>
+            <form id="product-form" class="form">
+                <div class="form-group">
+                    <label for="product-name">Product Name:</label>
+                    <input type="text" id="product-name" required placeholder="e.g., Fresh Tomatoes">
+                </div>
+
+                <div class="form-group">
+                    <label for="product-category">Category:</label>
+                    <select id="product-category" required>
+                        <option value="">Select Category</option>
+                        <option value="Vegetables">Vegetables</option>
+                        <option value="Fruits">Fruits</option>
+                        <option value="Dairy">Dairy Products</option>
+                        <option value="Grains">Grains</option>
+                        <option value="Herbs">Herbs & Spices</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="product-price">Price (per unit):</label>
+                    <input type="number" id="product-price" required step="0.01" placeholder="e.g., 5.99">
+                </div>
+
+                <div class="form-group">
+                    <label for="product-quantity">Quantity Available:</label>
+                    <input type="number" id="product-quantity" required placeholder="e.g., 100">
+                </div>
+
+                <div class="form-group">
+                    <label for="product-description">Description:</label>
+                    <textarea id="product-description" rows="4" placeholder="Describe your product..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="product-unit">Unit of Measurement:</label>
+                    <input type="text" id="product-unit" placeholder="e.g., kg, lbs, dozen">
+                </div>
+
+                <button type="submit" class="btn-submit">Add Product</button>
+            </form>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2>About Us</h2>
+            <p>We are a local farm dedicated to providing fresh, quality products to our community. Our commitment is to sustainable farming practices and customer satisfaction.</p>
+            <h3>Contact Information</h3>
+            <p>Email: info@farmfresh.com</p>
+            <p>Phone: (123) 456-7890</p>
+            <p>Location: Our Farm, Rural Area</p>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 Farm Fresh Products. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
